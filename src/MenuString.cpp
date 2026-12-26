@@ -21,7 +21,7 @@ TitleFlags MenuString::getTitle(char * buf, const uint8_t& len) {
 	// Title
 
 	uint8_t testLen = strlen(title);
-	if (len<(testLen + string.length()) && isOpen) {
+	if (len<=(testLen + string.length()) && isOpen) {
 		temp = &title[testLen-1];
 	} else {
 		temp = title;
